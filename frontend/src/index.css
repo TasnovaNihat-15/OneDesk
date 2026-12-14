@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2D68C4;
+  --color-primary-dark: #214F99;
+  --color-primary-soft: #EEF4FF;
+  --color-ink: #13233A;
+  --color-muted: #66758A;
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #13233A;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+button, a, input { font: inherit; }
+
+::selection {
+  background: #DCE9FF;
+  color: #214F99;
+}
+
+.form-input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #DDE6F3;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #13233A;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #2D68C4;
+  box-shadow: 0 0 0 4px rgba(45, 104, 196, 0.08);
+}
